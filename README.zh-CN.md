@@ -13,6 +13,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/varium-ai/bos-agent-ai?style=flat&color=fe5e00)](https://github.com/varium-ai/bos-agent-ai)
 [![Platforms](https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Linux-222222.svg)](#快速开始)
+[![LINUX DO](https://img.shields.io/badge/社区认可-LINUX%20DO-1a1a1a.svg)](https://linux.do/)
 
 [English](README.md) · **简体中文** · [中文官网](https://bosagent.cn/) · [Global](https://bosagent.ai/) · [下载正式版](https://bosagent.cn/download) · [使用文档](https://bosagent.cn/docs) · [安全机制](https://bosagent.cn/security) · [版本对比](https://bosagent.cn/open-source)
 
@@ -183,6 +184,7 @@ yarn pack:local
 
 ## 贡献、安全与开源许可
 
+- **社区友链**：感谢并认可 [LINUX DO](https://linux.do/) 社区，欢迎佬友一起交流反馈。
 - **参与贡献**：欢迎提交 Pull Request、缺陷报告与功能建议！请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 或前往 [GitHub Issues](https://github.com/varium-ai/bos-agent-ai/issues) 反馈。若改动了 `yarn.lock`，请同步更新 [`runtime/omp/manifest.json`](runtime/omp/manifest.json) 中的 `omp.lockfileSha256`。
 - **安全问题报告**：如发现安全漏洞，请勿在公开 Issue 中披露，请通过 [GitHub Security Advisories](https://github.com/varium-ai/bos-agent-ai/security/advisories/new) 私密上报，详见 [SECURITY.md](SECURITY.md)。
 - **开源许可**：项目自有代码采用 **[MIT 许可协议](LICENSE)**，再分发时请保留版权和许可声明。随包依赖与第三方组件（包括 Oh My Pi、Bun、React Bits、GSAP 及字体）继续适用其各自条款，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

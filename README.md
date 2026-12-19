@@ -13,6 +13,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/varium-ai/bos-agent-ai?style=flat&color=fe5e00)](https://github.com/varium-ai/bos-agent-ai)
 [![Platforms](https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Linux-222222.svg)](#quick-start)
+[![LINUX DO](https://img.shields.io/badge/Community-LINUX%20DO-1a1a1a.svg)](https://linux.do/)
 
 **English** · [简体中文](README.zh-CN.md) · [Website](https://bosagent.ai/) · [Download](https://bosagent.ai/download) · [Docs](https://bosagent.ai/docs) · [Security](https://bosagent.ai/security) · [Open Source vs. Full](https://bosagent.ai/open-source)
 
@@ -181,6 +182,7 @@ To upgrade later, pull the latest commits and re-run `yarn install --frozen-lock
 
 ## Contributing, Security & License
 
+- **Community**: Supported and discussed on [LINUX DO](https://linux.do/) — we recognize and appreciate the LINUX DO community.
 - **Contributing**: Pull requests and bug reports are welcome! Read [CONTRIBUTING.md](CONTRIBUTING.md) or open an issue on [GitHub Issues](https://github.com/varium-ai/bos-agent-ai/issues). If you modify `yarn.lock`, remember to update `omp.lockfileSha256` in [`runtime/omp/manifest.json`](runtime/omp/manifest.json).
 - **Security**: Please report vulnerabilities privately rather than in public issues. See [SECURITY.md](SECURITY.md) or use [GitHub Security Advisories](https://github.com/varium-ai/bos-agent-ai/security/advisories/new).
 - **License**: BosAgent Local's own code is licensed under the **[MIT License](LICENSE)**. Retain copyright and license notices when redistributing. Bundled and third-party components (including Oh My Pi, Bun, React Bits, GSAP, and fonts) remain under their respective licenses — see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
